@@ -1,5 +1,21 @@
 # Voraxis Data: Apify Actors for leads, jobs, AI knowledge and Shopify feeds
 
+## Find the right tool
+
+| I want to… | What I need to start | Open an example |
+|---|---|---|
+| Check a Shopify Merchant Center price or stock mismatch | One feed, a store hostname and a country | [Check the feed against the store](https://apify.com/andrii_horbach/shopify-markets-feed-qa/examples/shopify-feed-price-stock-check-demo) |
+| Check what changed before uploading a Google Shopping feed | Old and new exports for the same country, with matching offer IDs | [Compare feed releases](https://apify.com/andrii_horbach/shopify-markets-feed-qa/examples/compare-google-shopping-feed-releases) |
+| Extract public business emails and phones from websites | A list of domains or a Google Maps dataset | [Find contacts from a website list](https://apify.com/andrii_horbach/website-contact-extractor/examples/find-emails-from-website-list) |
+| Get jobs from Greenhouse, Lever or Ashby | A role and country, or specific ATS boards | [Find remote engineering jobs](https://apify.com/andrii_horbach/ats-jobs-scraper/examples/remote-engineering-jobs-germany) |
+| Find companies hiring for a specific role | A job title and country | [Find companies hiring data engineers](https://apify.com/andrii_horbach/hiring-leads-intelligence/examples/companies-hiring-data-engineers-us) |
+| Convert documentation to Markdown and RAG chunks | A public documentation URL | [Turn docs into source-linked chunks](https://apify.com/andrii_horbach/website-ai-knowledge-crawler/examples/docs-site-to-rag-chunks) |
+
+**First run:** Open the closest example to review the setup. Check the Actor’s current pricing on Apify before running it. Sign in, start with a small sample, and check the output before scaling up. Opening an example does not start a run.
+
+**Shopify tip:** If the page price looks right but Merchant Center reports a mismatch, check the exact offer link and variant for the same market and currency. Use the store audit for that task. The separate release comparison shows changes between exports; in its synthetic example, one item disappears and another goes from €49 in stock to €69 out of stock.
+
+
 Five ready-to-run data tools on [Apify Store](https://apify.com/andrii_horbach) by Voraxis Data, a solo developer from Ukraine. Each one runs in the cloud, needs no code, and charges only for useful results. Results export as JSON, CSV or Excel, or go to Google Sheets, Make, Zapier, n8n or the Apify API.
 
 This repository is a catalog. It holds no source code: run the tools on Apify.
